@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 405" role="img" aria-labelledby="title description">
+  <title id="title">Cloud IAM and Storage access control evidence</title>
+  <desc id="description">Project A contains exploration and storage observations. Project B contains role assignment and unsaved correction evidence. Object listing and post-revocation tests remain unverified.</desc>
+  <rect width="960" height="405" rx="20" fill="#f1f5f9"/>
+  <g fill="#172554" font-family="Arial, sans-serif">
+    <text x="32" y="48" font-size="26" font-weight="700">Cloud IAM and Storage access control</text>
+    <g stroke="#94a3b8" fill="#fff">
+      <rect x="32" y="78" width="432" height="199" rx="14"/>
+      <rect x="496" y="78" width="432" height="199" rx="14"/>
+    </g>
+    <g fill="#e6efff">
+      <rect x="50" y="137" width="396" height="52" rx="8"/>
+      <rect x="50" y="201" width="396" height="52" rx="8"/>
+      <rect x="514" y="137" width="396" height="52" rx="8"/>
+      <rect x="514" y="201" width="396" height="52" rx="8"/>
+    </g>
+    <g font-size="18" font-weight="700">
+      <text x="50" y="112">Project A · Exploration and storage</text>
+      <text x="514" y="112">Project B · IAM configuration</text>
+    </g>
+    <g font-size="15">
+      <text x="64" y="158" font-weight="700">Restricted identity</text>
+      <text x="64" y="178">Console required permission to edit project policy</text>
+      <text x="64" y="222" font-weight="700">Storage console</text>
+      <text x="64" y="242">Non-public bucket · two text objects visible</text>
+      <text x="528" y="158" font-weight="700">Saved policy</text>
+      <text x="528" y="178">Storage Object Viewer on the administrative identity</text>
+      <text x="528" y="222" font-weight="700">Correction form · before saving</text>
+      <text x="528" y="242">Storage Object Viewer selected for intended identity</text>
+    </g>
+    <rect x="32" y="300" width="896" height="76" rx="12" fill="#fff" stroke="#0f766e" stroke-dasharray="5 4"/>
+    <text x="50" y="328" font-size="17" font-weight="700" fill="#0f766e">Intended validation · results not captured</text>
+    <text x="50" y="352" font-size="15">Confirm denied access after revocation and test Cloud Shell object listing as the intended identity.</text>
+  </g>
+</svg>
